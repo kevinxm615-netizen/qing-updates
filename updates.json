@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T10:01:00+08:00",
+  "updatedAt": "2026-12-24T02:56:48.917Z",
   "apps": {
     "qingying": {
       "name": "轻影",
@@ -30,25 +30,41 @@
       "urgency": "normal",
       "publishedAt": "2026-12-24",
       "highlights": [
-        "新增软件内自动更新提醒，菜单栏与偏好设置均可一键检查",
-        "支持关闭自动检查更新，完全保持轻量离线体验",
-        "纯只读读取公开版本清单，绝不上传任何按键或个人数据"
+        "macOS 升级为固定外壳 + 动态内核热更新架构，后续更新仅约 0.8 MB 且永久保留辅助功能权限",
+        "支持软件内进度条下载 + SHA-256 完整性校验 + 自动覆盖重启（含国内加速兜底）",
+        "全面切换 GitHub Releases 官方发布，内置配置与规则零外部厂商标识"
       ],
-      "docUrl": "https://365.kdocs.cn/l/cvD5t83BOPic",
       "downloads": {
         "mac": {
-          "url": "https://www.kdocs.cn/l/cbpcbOk1cyjB",
-          "label": "macOS 版"
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingjian-v2.2.0/QingJian-2.2.0-macOS-arm64.zip",
+          "label": "macOS (Apple Silicon)",
+          "sha256": "37caf4bb005faf28f08576e86487c0f34cae8f32b33c7fa8851a2f4ec0da4ad8",
+          "sizeBytes": 1661279
+        },
+        "macRuntimePatch": {
+          "mode": "dylib-gz",
+          "minHostVersion": 1,
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingjian-v2.2.0/QingJian-2.2.0-mac-runtime.dylib.gz",
+          "sha256": "bdd219d4333205d8b10bfc2a156c13813a467e13b1a37bdb97e1dd5000fb6390",
+          "sizeBytes": 845914
         },
         "winInstaller": {
-          "url": "https://www.kdocs.cn/l/chb7gEGvVtGp",
-          "label": "Windows 安装版"
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingjian-v2.2.0/QingJian-2.2.0-win-x64-Setup.exe",
+          "label": "Windows 安装版",
+          "sha256": "7d0415a9b46e54002f3ab4a111a35eec01448d84535de81eb273e34496a2957b",
+          "sizeBytes": 65967786
         },
         "winPortable": {
-          "url": "https://www.kdocs.cn/l/cjUshYZlKNs2",
-          "label": "Windows 便携版"
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingjian-v2.2.0/QingJian-2.2.0-win-x64-Portable.zip",
+          "label": "Windows 便携版",
+          "sha256": "5532af0990971683220586f435cd7f12ab382e97fe0569155b8ca3328e0f3550",
+          "sizeBytes": 66842004
         }
-      }
+      },
+      "releasePageUrl": "https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingjian-v2.2.0"
     }
-  }
+  },
+  "mirrorPrefixes": [
+    "https://gh-proxy.com/"
+  ]
 }
