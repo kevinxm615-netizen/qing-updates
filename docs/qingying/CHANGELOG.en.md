@@ -6,6 +6,11 @@ Complete release history for **QingYing (轻影)** from `v1.6.4` to the latest v
 
 ---
 
+## v1.7.7 (2026-12-26) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.7)
+
+- **Added cross-platform Launch at Login setting & tray toggle**: Available under Settings → General and the menu bar / system tray menu. Launches silently to the background on sign-in without popping the workbench; on Windows, uses per-user registry run entry (no UAC needed) and auto-updates the path if a portable folder is moved.
+- **Fixed screenshot text re-editing & partial selection on macOS & Windows**: Stopped click/drag event bubbling inside the inline text editor from accidentally committing/closing the box, removed repeated forced `select()` calls, added exact CJK/ASCII & multiline click-to-caret placement, enabled native drag selection, and synced the editor's font metrics with the edited annotation.
+
 ## v1.7.6 (2026-12-24) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.6)
 
 - **Customizable first-level outer capture toolbar**: Drag-and-drop to reorder primary screenshot tools and quick actions, and insert custom `|` dividers to organize groups. The right-side completion/confirm controls and all secondary menus remain fixed for consistent muscle memory.
