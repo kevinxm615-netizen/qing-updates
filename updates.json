@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T03:37:14.720Z",
+  "updatedAt": "2026-12-26T16:01:59.392Z",
   "apps": {
     "qingying": {
       "name": "轻影",
-      "version": "1.7.6",
+      "version": "1.7.7",
       "urgency": "normal",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-26",
       "highlights": [
-        "截图一级外置工具栏支持拖拽排序与自定义分隔符 | 分区（锁定右侧完成/确认区及全部二级菜单）",
-        "修复 macOS / Windows 托盘菜单点击「检查更新」在最新版或异常时无弹窗提醒的问题"
+        "新增 Windows & macOS「开机自动启动」设置与托盘勾选开关，开机静默驻留后台（Windows 便携版移动目录自动修复路径）",
+        "修复双端截图文本二次编辑点击文字内部误关闭与强行全选的问题，支持双击精准落光标及鼠标拖拽局部选词编辑"
       ],
       "downloads": {
         "macArm64": {
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.6/QingYing-1.7.6-macOS-arm64.dmg",
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-macOS-arm64.dmg",
           "label": "macOS (Apple Silicon)",
-          "sha256": "81264082a8127cdd22d8adc2eebfc8d8c8983e7290334f37845e7180fc05ee69",
-          "sizeBytes": 177873774
+          "sha256": "3b7ff4bdd68432917ef6c63eb3918e4198f66c2619d0c6437948734c2426ea4b",
+          "sizeBytes": 178384551
         },
         "macArm64Patch": {
           "mode": "asar-gz",
           "minBaseVersion": "1.6.9",
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.6/QingYing-1.7.6-mac-app.asar.gz",
-          "sha256": "6bef833e6d76ab847a387fed3754efc08b50b5ff2ea6d8d4467443fb22c5ef9b",
-          "sizeBytes": 16936873
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-mac-app.asar.gz",
+          "sha256": "82bc4255ffc0018d6508e81af8bf4f78147370b03ff65835e1c3164885ef8947",
+          "sizeBytes": 17440156
         },
         "winX64": {
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.6/QingYing-1.7.6-win-x64.zip",
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-win-x64.zip",
           "label": "Windows (x64)",
-          "sha256": "e81f324a26a249450d7d024a00b293292e337e6f56e5c334d349134ff3c0e753",
-          "sizeBytes": 202724981
+          "sha256": "e6cceb9deb5f9d1f81d0de8fd6668f6f4c1573f350cb260f50d331bacb22b57c",
+          "sizeBytes": 203229046
         },
         "winX64Patch": {
           "mode": "asar-gz",
           "minBaseVersion": "1.7.0",
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.6/QingYing-1.7.6-win-app.asar.gz",
-          "sha256": "adef59994f3cb812ae60e1c69a3c05558c73c151e4781c60bd443bf818fcc869",
-          "sizeBytes": 16935423
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-win-app.asar.gz",
+          "sha256": "5bbfd438659e90d7397fa142f4b12ae20a8605074cddccb7a16e174a4cb1c549",
+          "sizeBytes": 17439268
         }
       },
-      "releasePageUrl": "https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.6"
+      "releasePageUrl": "https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.7"
     },
     "qingjian": {
       "name": "轻键",
