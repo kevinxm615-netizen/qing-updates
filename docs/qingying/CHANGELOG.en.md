@@ -6,6 +6,13 @@ Complete release history for **QingYing (轻影)** from `v1.6.4` to the latest v
 
 ---
 
+## v1.7.10 (2026-12-31) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.10)
+
+- **Important note for Windows users**: Builds prior to `v1.7.10` ship the legacy updater whose "Restart & Update" button may not respond. Please manually download and extract `QingYing-1.7.10-win-x64.zip` over your existing folder once; all future updates will then patch and restart automatically in-app.
+- **Fixed Windows in-app update restart**: Switched physical `app.asar` checks and staging to `original-fs` (preventing false `EACCES` / unnecessary UAC prompts on portable folders), upgraded `apply-update.ps1` to UTF-8 BOM + JSON config with child-process waiting, 20×250ms copy retries, `.bak` rollback, and logging, and ensured fast teardown of tray & windows with an `app.exit(0)` watchdog.
+- **Fixed update alert drag-region click swallowing & Settings button**: Scoped `-webkit-app-region: drag` strictly to the header bar, surfaced all install errors to the UI, and changed the Settings page action to trigger restart directly when ready.
+- **Includes all `v1.7.9` Windows fixes**: Pinned image drag no longer auto-enlarges, video capture no longer intermittently turns black, and taskbar Calendar/menus stay open on capture.
+
 ## v1.7.9 (2026-12-31) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9)
 
 - **Fixed Windows pinned desktop image auto-enlarging on drag**: Upgraded the native Win32 helper with Per-Monitor-V2 DPI awareness and `SetWindowPos(SWP_NOSIZE)` dragging to eliminate cumulative DPI rounding growth (125% / 150% / 175%); locked canonical dimensions, ignored accidental wheel ticks while dragging, and bundled the versioned script inside `app.asar` so incremental in-app updates deliver it automatically.

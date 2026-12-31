@@ -10,17 +10,17 @@ Two free, focused desktop productivity utilities — **native on macOS (Apple Si
 
 | App | Latest Version | Summary | Product Guide | Changelog | Promo Video | Download |
 | --- | --- | --- | --- | --- | --- | --- |
-| **QingYing (轻影)** | `v1.7.9` | Screenshot & annotation, scrolling capture, offline OCR auto-redaction, auto-zoom screen recording / GIF, desktop pins, clipboard history, quick translate & media converter | [English](docs/qingying/README.en.md) · [中文](docs/qingying/README.md) | [Changelog](docs/qingying/CHANGELOG.en.md) · [中文](docs/qingying/CHANGELOG.md) | [Watch 1080p](https://github.com/kevinxm615-netizen/qing-updates/releases/download/media-assets/QingYing-Product-Showcase.mp4) | [v1.7.9 Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9) |
+| **QingYing (轻影)** | `v1.7.10` | Screenshot & annotation, scrolling capture, offline OCR auto-redaction, auto-zoom screen recording / GIF, desktop pins, clipboard history, quick translate & media converter | [English](docs/qingying/README.en.md) · [中文](docs/qingying/README.md) | [Changelog](docs/qingying/CHANGELOG.en.md) · [中文](docs/qingying/CHANGELOG.md) | [Watch 1080p](https://github.com/kevinxm615-netizen/qing-updates/releases/download/media-assets/QingYing-Product-Showcase.mp4) | [v1.7.10 Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.10) |
 | **QingJian (轻键)** | `v2.2.0` | Direct `Space + 1/2/3` IME & sub-mode switching, per-app bindings with auto-memory, and `Space + Letter` app launcher | [English](docs/qingjian/README.en.md) · [中文](docs/qingjian/README.md) | [Changelog](docs/qingjian/CHANGELOG.en.md) · [中文](docs/qingjian/CHANGELOG.md) | [Watch 1080p](https://github.com/kevinxm615-netizen/qing-updates/releases/download/media-assets/QingJian-Product-Showcase.mp4) | [v2.2.0 Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingjian-v2.2.0) |
 
 ---
 
 ## Quick Downloads
 
-### QingYing (轻影) v1.7.9
+### QingYing (轻影) v1.7.10
 
-- **macOS (Apple Silicon)**: [QingYing-1.7.9-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-macOS-arm64.dmg) (subsequent updates download an ~16 MB in-app incremental patch and keep macOS permissions intact)
-- **Windows (x64 Portable)**: [QingYing-1.7.9-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-win-x64.zip) (extract to a local drive folder; subsequent updates apply in-app with progress bar)
+- **macOS (Apple Silicon)**: [QingYing-1.7.10-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-macOS-arm64.dmg) (subsequent updates download an ~4.5 MB in-app incremental patch and keep macOS permissions intact)
+- **Windows (x64 Portable)**: [QingYing-1.7.10-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-win-x64.zip) (**Pre-`v1.7.10` Windows users: please manually download and overwrite once**; future updates will then patch and restart automatically in-app)
 
 ### QingJian (轻键) v2.2.0
 

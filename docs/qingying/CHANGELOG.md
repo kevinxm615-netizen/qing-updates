@@ -6,6 +6,13 @@
 
 ---
 
+## v1.7.10（2026-12-31）· [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.10)
+
+- **【Windows 重要提示】**：`v1.7.9` 及更早旧版客户端点击「立即重启更新」可能无反应，请本次手动下载并解压覆盖 `v1.7.10` 完整绿色包一次；升级到 `v1.7.10` 后，后续版本即可自动完成软件内增量更新与一键重启。
+- **彻底修复 Windows 端软件内更新无法重启**：改用 `original-fs` 检测物理 `app.asar` 权限避免误触发 UAC 与中文/空格路径参数错误；更新脚本改为 UTF-8 BOM + JSON 配置，新增主/子进程等待、20 次×250ms 拷贝重试、失败回滚 `.bak` 与详细日志；退出更新时主动销毁托盘与全部窗口并加 `app.exit(0)` 兜底。
+- **修复更新弹窗拖拽区吞点击并优化设置页**：将 `WebkitAppRegion: 'drag'` 收窄至仅顶栏标题区，正文与底部按钮完全独立可点，并透传所有错误反馈；设置页在补丁就绪时直接显示「立即重启更新」按钮。
+- **完整包含 `v1.7.9` 的 3 项 Windows 修复**：贴图按住拖拽不再自动放大、截视频不再间歇性变黑、截任务栏日历/开始菜单/右键菜单不再自动收回。
+
 ## v1.7.9（2026-12-31）· [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9)
 
 - **修复 Windows 端桌面贴图按住拖拽自动放大**：升级原生 Win32 助手启用 Per-Monitor-V2 DPI 感知与 `SetWindowPos(SWP_NOSIZE)` 拖拽引擎，彻底消除分数 DPI 缩放（125% / 150% / 175%）下的累积膨胀；拖拽期间自动忽略滚轮误触并锁定窗口逻辑尺寸，增量热更新内置自同步脚本即可直接生效。

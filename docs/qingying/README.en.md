@@ -1,18 +1,18 @@
-[English](README.en.md) · [简体中文](README.md) · [Changelog](CHANGELOG.en.md) · [Releases Hub](../../README.en.md) · [GitHub Releases](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9)
+[English](README.en.md) · [简体中文](README.md) · [Changelog](CHANGELOG.en.md) · [Releases Hub](../../README.en.md) · [GitHub Releases](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.10)
 
-# QingYing (轻影) · v1.7.9 Product Guide
+# QingYing (轻影) · v1.7.10 Product Guide
 
 A fast, free desktop utility for screenshots, offline privacy redaction, smart auto-zoom recording, desktop pins, clipboard history, quick translate, and local media conversion — **native on macOS & Windows · 100% offline · zero telemetry**.
 
 ---
 
-## Direct Downloads (v1.7.9)
+## Direct Downloads (v1.7.10)
 
-- **macOS (Apple Silicon)**: [QingYing-1.7.9-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-macOS-arm64.dmg) (drag into `Applications`; future updates install via an ~16 MB in-app incremental patch that preserves macOS permissions)
-- **Windows (x64 Portable)**: [QingYing-1.7.9-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-win-x64.zip) (extract to a local drive folder and launch `轻影.exe`; future updates apply in-app with live progress)
-- **All Releases & Checksums**: [GitHub Release v1.7.9](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9) · [Full Changelog](CHANGELOG.en.md)
+- **macOS (Apple Silicon)**: [QingYing-1.7.10-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-macOS-arm64.dmg) (drag into `Applications`; future updates install via an ~16 MB in-app incremental patch that preserves macOS permissions)
+- **Windows (x64 Portable)**: [QingYing-1.7.10-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-win-x64.zip) (extract to a local drive folder and launch `轻影.exe`; future updates apply in-app with live progress)
+- **All Releases & Checksums**: [GitHub Release v1.7.10](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.10) · [Full Changelog](CHANGELOG.en.md)
 
-> **What's new in v1.7.9**: Fixed Windows pinned desktop image auto-enlarging while dragging (upgraded to a native Win32 `SWP_NOSIZE` drag engine delivered directly via the incremental in-app patch); fixed intermittent black video frames on Windows screenshot launch (disabled `WDA_EXCLUDEFROMCAPTURE` on the overlay to avoid DWM/MPO conflicts and added a black-frame retry guard); fixed Windows taskbar Calendar, Start Menu, and context menus collapsing before capture (capture-before-reveal with post-paint presentation).
+> **Important note for v1.7.10**: Completely fixed the Windows "Restart & Update" button failing to restart (uses `original-fs` to avoid unnecessary UAC prompts, scopes the frameless drag handle strictly to the header, waits for child processes with 20× copy retries, tears down the tray on quit, and adds direct restart in Settings). Includes all `v1.7.9` Windows fixes (pin drag no longer grows, video capture no longer intermittently blacks out, taskbar Calendar stays open). **Pre-`v1.7.10` Windows users: please manually download and extract the full portable zip once so future automatic updates work seamlessly.**
 
 ---
 
@@ -28,14 +28,14 @@ Click the thumbnail below to watch the full 1080p showcase video:
 
 ### macOS (~1 min)
 
-1. Download [QingYing-1.7.9-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-macOS-arm64.dmg).
+1. Download [QingYing-1.7.10-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-macOS-arm64.dmg).
 2. Open the DMG and drag **轻影** into `Applications`.
 3. On first launch, if Gatekeeper warns about an unverified developer, right-click the app in `Applications` → **Open** (or allow it under **System Settings → Privacy & Security**).
 4. Grant **Screen Recording** and **Accessibility** permissions when prompted (Accessibility enables click-driven auto-zoom recording and double-click clipboard pasting).
 
 ### Windows (~30 sec, Portable)
 
-1. Download [QingYing-1.7.9-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-win-x64.zip).
+1. Download [QingYing-1.7.10-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-win-x64.zip).
 2. Right-click → **Extract All** to a fixed local folder (e.g., `C:\QingYing\` or `D:\Tools\QingYing\`). Avoid launching directly from inside a zip preview, UNC network share, or VM shared desktop path.
 3. Run `轻影.exe` (supports single-instance wakeup, tray icon, and automatic software-rendering fallback). Pin it to your taskbar for quick access.
 
