@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T05:15:32.009Z",
+  "updatedAt": "2026-12-31T06:02:10.348Z",
   "apps": {
     "qingying": {
       "name": "轻影",
@@ -8,7 +8,7 @@
       "urgency": "important",
       "publishedAt": "2026-12-31",
       "highlights": [
-        "【Windows 重要提示】v1.7.9 及以前旧版在软件内点击「立即重启更新」可能无反应，请本次手动下载并解压覆盖 v1.7.10 完整绿色包一次；升级到 v1.7.10 后，后续所有版本均可自动完成软件内增量更新与一键重启",
+        "【Windows 重要提示】旧版（v1.7.9 及以前）请本次手动下载覆盖 v1.7.10 完整绿色包一次（升级后永久恢复一键自动重启热更新）：可直接点下方「立即更新」或「GitHub 发布页」，直链下载：https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-win-x64.zip",
         "彻底修复 Windows 端软件内更新点击「立即重启更新」无反应的问题（改用 original-fs 避免误触 UAC、修复无边框拖拽区吞点击、增加子进程等待与 20 次拷贝重试、强制清理托盘退出并在设置页支持直接重启）",
         "完整包含 v1.7.9 的 3 项 Windows 修复：桌面贴图按住拖拽不再自动放大、截视频不再间歇性变黑、截任务栏日历与右键菜单不再自动收回"
       ],
