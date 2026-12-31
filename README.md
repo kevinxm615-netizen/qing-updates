@@ -10,17 +10,17 @@
 
 | 产品 | 当前版本 | 核心定位 | 产品介绍 | 历史版本 | 宣传视频 | 直达下载 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **轻影 (QingYing)** | `v1.7.7` | 截图、滚动长截图、离线自动脱敏、智能录屏 / GIF、桌面贴图、悬浮剪贴板、速译 OCR 与格式转换 | [中文介绍](docs/qingying/README.md) · [English](docs/qingying/README.en.md) | [更新日志](docs/qingying/CHANGELOG.md) · [EN](docs/qingying/CHANGELOG.en.md) | [观看 1080p 演示](https://github.com/kevinxm615-netizen/qing-updates/releases/download/media-assets/QingYing-Product-Showcase.mp4) | [v1.7.7 Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.7) |
+| **轻影 (QingYing)** | `v1.7.8` | 截图、滚动长截图、离线自动脱敏、智能录屏 / GIF、桌面贴图、悬浮剪贴板、速译 OCR 与格式转换 | [中文介绍](docs/qingying/README.md) · [English](docs/qingying/README.en.md) | [更新日志](docs/qingying/CHANGELOG.md) · [EN](docs/qingying/CHANGELOG.en.md) | [观看 1080p 演示](https://github.com/kevinxm615-netizen/qing-updates/releases/download/media-assets/QingYing-Product-Showcase.mp4) | [v1.7.8 Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.8) |
 | **轻键 (QingJian)** | `v2.2.0` | `Space + 1/2/3` 直达输入法与中英文子模式、按软件绑定与切窗记忆、`Space + 字母` 秒启应用 | [中文介绍](docs/qingjian/README.md) · [English](docs/qingjian/README.en.md) | [更新日志](docs/qingjian/CHANGELOG.md) · [EN](docs/qingjian/CHANGELOG.en.md) | [观看 1080p 演示](https://github.com/kevinxm615-netizen/qing-updates/releases/download/media-assets/QingJian-Product-Showcase.mp4) | [v2.2.0 Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingjian-v2.2.0) |
 
 ---
 
 ## 快速下载
 
-### 轻影 (QingYing) v1.7.7
+### 轻影 (QingYing) v1.7.8
 
-- **macOS (Apple Silicon)**：[QingYing-1.7.7-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-macOS-arm64.dmg)（首次安装；后续支持软件内约 16 MB 增量热更新，保留系统权限）
-- **Windows (x64 绿色便携版)**：[QingYing-1.7.7-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-win-x64.zip)（解压到本地固定目录运行；后续支持软件内进度条覆盖更新）
+- **macOS (Apple Silicon)**：[QingYing-1.7.8-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.8/QingYing-1.7.8-macOS-arm64.dmg)（首次安装；后续支持软件内约 16 MB 增量热更新，保留系统权限）
+- **Windows (x64 绿色便携版)**：[QingYing-1.7.8-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.8/QingYing-1.7.8-win-x64.zip)（解压到本地固定目录运行；后续支持软件内进度条覆盖更新）
 
 ### 轻键 (QingJian) v2.2.0
 

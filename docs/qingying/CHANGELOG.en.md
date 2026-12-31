@@ -6,6 +6,14 @@ Complete release history for **QingYing (轻影)** from `v1.6.4` to the latest v
 
 ---
 
+## v1.7.8 (2026-12-31) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.8)
+
+- **Hardened cross-platform update delivery**: Added domestic mirror manifest fallback, raised per-mirror timeout to 8s with automatic retries, fixed Windows transparent update window reveal stalls (and only records cooldown once actually shown), added stale checks on reopen/wake/unlock, and added a compact update pill in the main workbench header.
+- **Fixed screenshot text drift, resize math & universal double-click**: Added capture-phase `mouseup`/`blur` guards and drag deadzones so clicking text never sticks to the cursor; eliminated first-pixel padding jumps and 45° scaling jumps, added 4 corner inline resize handles, and enabled double-clicking blank area to finish captures under any active tool.
+- **Interactive mouse resizing for Zoom Callout**: Magnified popup frames now resize smoothly via all 8 handles (up to `5.0×`, anchoring the opposite edge/corner), and source rectangles resize via all 4 corners.
+- **Fixed post-unlock desktop pin drag lag**: Switched pin dragging to 120Hz main-process OS-cursor polling (immune to Chromium `rAF` occlusion throttling) and refreshed visible pins after wake, unlock, or display changes without stealing focus.
+- **Fixed Step Stitch caption truncation & Chinese IME input**: Removed the 2-line cap and ellipsis truncation so wrapped and explicit multi-line captions render in full across vertical and horizontal layouts; switched to IME-safe controlled fields and activated macOS focus binding so Chinese input works reliably.
+
 ## v1.7.7 (2026-12-26) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.7)
 
 - **Added cross-platform Launch at Login setting & tray toggle**: Available under Settings → General and the menu bar / system tray menu. Launches silently to the background on sign-in without popping the workbench; on Windows, uses per-user registry run entry (no UAC needed) and auto-updates the path if a portable folder is moved.

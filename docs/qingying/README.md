@@ -1,18 +1,18 @@
-[简体中文](README.md) · [English](README.en.md) · [更新日志](CHANGELOG.md) · [发布中心](../../README.md) · [GitHub Releases](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.7)
+[简体中文](README.md) · [English](README.en.md) · [更新日志](CHANGELOG.md) · [发布中心](../../README.md) · [GitHub Releases](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.8)
 
-# 轻影 (QingYing) · v1.7.7 产品介绍与使用指南
+# 轻影 (QingYing) · v1.7.8 产品介绍与使用指南
 
 一款专为日常高效截图、隐私脱敏配图、操作演示录制与跨端协作打造的免费桌面效率工具 —— **macOS & Windows 双端原生支持 · 100% 本地离线运行 · 零遥测零上传**。
 
 ---
 
-## 正式版直达下载（v1.7.7）
+## 正式版直达下载（v1.7.8）
 
-- **macOS 安装包（Apple Silicon）**：[QingYing-1.7.7-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-macOS-arm64.dmg)（首次打开拖入「应用程序」即可；后续更新走软件内约 16 MB 增量热更新，自动保留系统权限）
-- **Windows 绿色便携版（Win10 / Win11 64 位）**：[QingYing-1.7.7-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-win-x64.zip)（解压到本地固定目录双击 `轻影.exe` 即用；后续更新走软件内进度条下载覆盖）
-- **全部版本与校验信息**：[GitHub Release v1.7.7](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.7) · [历史更新日志](CHANGELOG.md)
+- **macOS 安装包（Apple Silicon）**：[QingYing-1.7.8-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.8/QingYing-1.7.8-macOS-arm64.dmg)（首次打开拖入「应用程序」即可；后续更新走软件内约 16 MB 增量热更新，自动保留系统权限）
+- **Windows 绿色便携版（Win10 / Win11 64 位）**：[QingYing-1.7.8-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.8/QingYing-1.7.8-win-x64.zip)（解压到本地固定目录双击 `轻影.exe` 即用；后续更新走软件内进度条下载覆盖）
+- **全部版本与校验信息**：[GitHub Release v1.7.8](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.8) · [历史更新日志](CHANGELOG.md)
 
-> **v1.7.7 亮点**：新增 Windows & macOS「开机自动启动」设置与托盘勾选开关（开机静默驻留后台，Windows 便携版移动目录自动修复路径）；修复双端截图文本二次编辑点击内部误关闭与强行全选的问题，支持双击精准落光标与拖拽局部选词编辑。
+> **v1.7.8 亮点**：全面加固双端更新推送与弹窗展示（补入国内加速源、8s 超时+自动重试、唤醒/二次打开补检及工作台顶栏更新入口）；修复截图文字标注点击跟随位移与缩放跳变，新增行内四角缩放并支持任意工具下双击空白完成截图；放大框支持 8 向弹窗与 4 角源区域鼠标自由拖拽缩放（最高 5.0×）；修复解锁后贴图拖拽卡顿；修复步骤拼图多行说明自动折叠截断与无法输入中文（IME）的问题。
 
 ---
 
@@ -28,14 +28,14 @@
 
 ### 1. macOS 安装（约 1 分钟）
 
-1. 下载 [QingYing-1.7.7-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-macOS-arm64.dmg)。
+1. 下载 [QingYing-1.7.8-macOS-arm64.dmg](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.8/QingYing-1.7.8-macOS-arm64.dmg)。
 2. 双击打开安装镜像，将「轻影」图标拖入 `Applications`（应用程序）文件夹。
 3. 首次打开若系统提示「无法验证开发者」，在「应用程序」中右键「轻影」→ 选择「打开」（或在「系统设置 → 隐私与安全性」底部点击「仍要打开」）。
 4. 按首次引导勾选 **「屏幕录制」** 和 **「辅助功能」** 权限（开启辅助功能后，录屏可精确捕获点击焦点自动缩放，剪贴板也支持双击直贴）。
 
 ### 2. Windows 安装（约 30 秒，绿色免安装）
 
-1. 下载 [QingYing-1.7.7-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.7/QingYing-1.7.7-win-x64.zip)。
+1. 下载 [QingYing-1.7.8-win-x64.zip](https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.8/QingYing-1.7.8-win-x64.zip)。
 2. 右键压缩包选择 **「全部解压缩」** 到 Windows 本地磁盘固定目录（例如 `C:\轻影\` 或 `D:\Tools\轻影\`；请勿直接在压缩包预览窗口、网络共享盘或虚拟机共享桌面路径中运行，否则 Windows 沙箱会拦截渲染进程启动）。
 3. 进入本地解压目录，双击带轻影图标的 `轻影.exe` 即可启动（支持单实例唤醒、托盘唤出、显卡异常自动软渲染回退）。建议右键「固定到任务栏」方便随时呼出。
 
