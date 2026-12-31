@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T04:12:39.843Z",
+  "updatedAt": "2026-12-31T05:15:32.009Z",
   "apps": {
     "qingying": {
       "name": "轻影",
-      "version": "1.7.9",
-      "urgency": "normal",
+      "version": "1.7.10",
+      "urgency": "important",
       "publishedAt": "2026-12-31",
       "highlights": [
-        "修复 Windows 端桌面贴图按住拖拽时自动放大的问题（升级原生 Win32 SWP_NOSIZE 拖拽引擎，增量热更新即可直接生效）",
-        "修复 Windows 端启动截图时正在播放的视频间歇性变黑的问题（关闭遮罩层排除标记避免干扰 DWM/MPO 合成，并增加黑帧自动重试）",
-        "修复 Windows 端截取任务栏日历、开始菜单与右键菜单时弹窗自动收回的问题（改为先冻结抓屏再无闪烁呈现遮罩层）"
+        "【Windows 重要提示】v1.7.9 及以前旧版在软件内点击「立即重启更新」可能无反应，请本次手动下载并解压覆盖 v1.7.10 完整绿色包一次；升级到 v1.7.10 后，后续所有版本均可自动完成软件内增量更新与一键重启",
+        "彻底修复 Windows 端软件内更新点击「立即重启更新」无反应的问题（改用 original-fs 避免误触 UAC、修复无边框拖拽区吞点击、增加子进程等待与 20 次拷贝重试、强制清理托盘退出并在设置页支持直接重启）",
+        "完整包含 v1.7.9 的 3 项 Windows 修复：桌面贴图按住拖拽不再自动放大、截视频不再间歇性变黑、截任务栏日历与右键菜单不再自动收回"
       ],
       "downloads": {
         "macArm64": {
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-macOS-arm64.dmg",
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-macOS-arm64.dmg",
           "label": "macOS (Apple Silicon)",
-          "sha256": "75c921f84673856fed6c34f6902b4308c865b45afbce5de5d8d2234e5c592210",
-          "sizeBytes": 165627931
+          "sha256": "8295005e43b0fb004a5bd3616b077c125a0776f86295ff4e8e79f04506c040af",
+          "sizeBytes": 165630525
         },
         "macArm64Patch": {
           "mode": "asar-gz",
           "minBaseVersion": "1.6.9",
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-mac-app.asar.gz",
-          "sha256": "4a6c66263fd332e986fedf9a71749cf8039cdaff6ec660dc26db14f54c466d5e",
-          "sizeBytes": 4734895
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-mac-app.asar.gz",
+          "sha256": "21f68cd92b4dce8e500b947ba1faf9f948ffb42ce15a2134fcb3f85d27b43000",
+          "sizeBytes": 4736745
         },
         "winX64": {
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-win-x64.zip",
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-win-x64.zip",
           "label": "Windows (x64)",
-          "sha256": "3aa6a4f21b90f89faad9a13d345a7ea0d283e6bc92b179bbd334238355d16e20",
-          "sizeBytes": 190457334
+          "sha256": "880104273b1b111fdedda03c423ec7f2164e964508ca91e05d69f17b1439a946",
+          "sizeBytes": 190459249
         },
         "winX64Patch": {
           "mode": "asar-gz",
-          "minBaseVersion": "1.7.0",
-          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.9/QingYing-1.7.9-win-app.asar.gz",
-          "sha256": "ab2cf3df21d400516abc29d88bb920654100a83056c32e2e399ac18b2d3782d8",
-          "sizeBytes": 4734111
+          "minBaseVersion": "1.7.10",
+          "url": "https://github.com/kevinxm615-netizen/qing-updates/releases/download/qingying-v1.7.10/QingYing-1.7.10-win-app.asar.gz",
+          "sha256": "3430ba6d36f8e9afcb89e6f8579face89c62590e8c8a2d2f6006f44e8cc180fe",
+          "sizeBytes": 4736217
         }
       },
-      "releasePageUrl": "https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9"
+      "releasePageUrl": "https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.10"
     },
     "qingjian": {
       "name": "轻键",
