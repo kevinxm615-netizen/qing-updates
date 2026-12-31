@@ -119,4 +119,4 @@ Never. It runs 100% locally and pauses automatically in macOS password fields. U
 
 ## 6. Companion Tool
 
-- **QingYing (轻影) v1.7.8**: Window-snap capture with customizable toolbar, offline OCR auto-redaction, 20 device mockups, auto-zoom recording / GIF, anti-duplicate scrolling capture, frosted clipboard history, pins & quick translate — [Explore QingYing](../qingying/README.en.md) · [Changelog](../qingying/CHANGELOG.en.md)
+- **QingYing (轻影) v1.7.9**: Window-snap capture with customizable toolbar, offline OCR auto-redaction, 20 device mockups, auto-zoom recording / GIF, anti-duplicate scrolling capture, frosted clipboard history, pins & quick translate — [Explore QingYing](../qingying/README.en.md) · [Changelog](../qingying/CHANGELOG.en.md)

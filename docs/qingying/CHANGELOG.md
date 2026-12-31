@@ -6,6 +6,12 @@
 
 ---
 
+## v1.7.9（2026-12-31）· [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9)
+
+- **修复 Windows 端桌面贴图按住拖拽自动放大**：升级原生 Win32 助手启用 Per-Monitor-V2 DPI 感知与 `SetWindowPos(SWP_NOSIZE)` 拖拽引擎，彻底消除分数 DPI 缩放（125% / 150% / 175%）下的累积膨胀；拖拽期间自动忽略滚轮误触并锁定窗口逻辑尺寸，增量热更新内置自同步脚本即可直接生效。
+- **修复 Windows 端启动截图时视频间歇性变黑**：Windows 下关闭截图遮罩层的 `WDA_EXCLUDEFROMCAPTURE` 排除标记，避免透明置顶层覆盖硬件加速/MPO 视频时干扰 DWM 合成；新增 16×16 采样全黑帧检测与自动重试兜底。
+- **修复 Windows 端截取任务栏日历/菜单时弹窗自动收回**：Windows 冻结截图与速译模式改为**先抓屏、后定位与呈现遮罩层**，并在画布绘制完成后无闪烁显示；全屏截图仅在主工作台处于聚焦态时才隐藏。
+
 ## v1.7.8（2026-12-31）· [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.8)
 
 - **全面加固双端更新推送与展示**：更新清单源补入国内加速镜像，单源超时放宽至 8 秒并支持失败自动重试；修复 Windows 无边框透明更新弹窗偶发卡死与冷却提前消耗的问题；二次唤起、睡眠唤醒与锁屏解锁时自动补检，并在主工作台顶栏新增更新提醒按钮与设置角标。

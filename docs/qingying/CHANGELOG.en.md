@@ -6,6 +6,12 @@ Complete release history for **QingYing (轻影)** from `v1.6.4` to the latest v
 
 ---
 
+## v1.7.9 (2026-12-31) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.9)
+
+- **Fixed Windows pinned desktop image auto-enlarging on drag**: Upgraded the native Win32 helper with Per-Monitor-V2 DPI awareness and `SetWindowPos(SWP_NOSIZE)` dragging to eliminate cumulative DPI rounding growth (125% / 150% / 175%); locked canonical dimensions, ignored accidental wheel ticks while dragging, and bundled the versioned script inside `app.asar` so incremental in-app updates deliver it automatically.
+- **Fixed intermittent black video frames on Windows capture**: Disabled `WDA_EXCLUDEFROMCAPTURE` on the Windows capture overlay to avoid DWM/MPO conflicts over hardware-accelerated video playback, and added a 16×16 black-frame detection retry guard.
+- **Fixed Windows taskbar Calendar, Start Menu & context menus collapsing on capture**: Switched Windows frozen screenshot and OCR translate modes to capture-before-reveal with post-paint presentation, and ensured fullscreen capture only hides the workbench when focused.
+
 ## v1.7.8 (2026-12-31) · [GitHub Release](https://github.com/kevinxm615-netizen/qing-updates/releases/tag/qingying-v1.7.8)
 
 - **Hardened cross-platform update delivery**: Added domestic mirror manifest fallback, raised per-mirror timeout to 8s with automatic retries, fixed Windows transparent update window reveal stalls (and only records cooldown once actually shown), added stale checks on reopen/wake/unlock, and added a compact update pill in the main workbench header.
